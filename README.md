@@ -5,7 +5,7 @@ de Swagger UI está disponible en `/api-docs`.
 
 ## Requisitos
 
-- Node.js 18 o superior
+- Node.js 22 o superior
 - npm
 
 ## Ejecutar
