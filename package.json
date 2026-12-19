@@ -1,0 +1,14 @@
+{
+  "name": "usuarios-api",
+  "version": "1.0.0",
+  "description": "API CRUD de usuarios con documentación Swagger",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
